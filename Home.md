@@ -3,8 +3,8 @@
 <!-- Prevfogo logo -->
 [prevfogo_logo]: https://github.com/lmotta/ms_planetary_scenes/blob/main/resources/prev-fogo-logo.png?raw=true
 [![ibama_logo]](http://www.ibama.gov.br) ![prevfogo_logo]
-# Notebook for use images from Microsoft Planetary Computer  
-[Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/)  
+# Notebook for use images from [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/)  
+JupyterLab "CPU - Python" Enviroment  
 ## Clone this repository: ##  
 * **Menu: File-> Open from URL...**  
 https://raw.githubusercontent.com/lmotta/ms_planetary_scenes/main/clone_ms_planetary_scenes.ipynb  
@@ -35,3 +35,8 @@ It will be clone this repository in '~/PlanetaryComputerExamples_prevfogo'
   * Scenes:
     * Choose the date of the scenes to add them to the Map
     * Can use the Play for change date automatic
+  * Magnifying:
+    * Magnifying glass able to display a portion of the map with other image with diferent zoom
+    * Select satellite image provider: Google, Esri or -- None -- for disable
+    * Select offset Zoom: The level to sum for current map zoom
+    * When has selected image provider the mouse clik enable/disable this tool
