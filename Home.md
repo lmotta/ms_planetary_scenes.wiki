@@ -30,13 +30,13 @@ It will be clone this repository in '~/PlanetaryComputerExamples_prevfogo'
       * Need keys: FeatureCollection, name and features
       * CRS: WGS 84 (EPSG 4326)
     * Select field: Field for find a feature
-    * Select value: The value define the feature to add in Map
+    * Select value: The attribute value using for define the feature that will be added in Map
     * Remove Geojson: Remove the Geojson layer
   * Scenes:
     * Choose the date of the scenes to add them to the Map
     * Can use the Play for change date automatic
   * Magnifying:
     * Magnifying glass able to display a portion of the map with other image with diferent zoom
-    * Select satellite image provider: Google, Esri or -- None -- for disable
-    * Select offset Zoom: The level to sum for current map zoom
+    * Select satellite image provider: Google or Esri. Use -- None -- for disable this tool
+    * Offset Zoom: The level to sum for current map zoom
     * When has selected image provider the mouse clik enable/disable this tool
