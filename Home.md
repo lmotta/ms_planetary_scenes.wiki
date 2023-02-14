@@ -21,13 +21,16 @@ It will be clone this repository in '~/PlanetaryComputerExamples_prevfogo'
     * Dates range: Initial and End
     * Collections: Select collections
     * Rectangle: Draw a rectangle in map (define the AOI)
-    * **Result**: Creating the set of scenes by date (using for Scenes widget in Map)
+    * **Results**:
+      * Create the set of scenes by date (using for Scenes widget in Map) - Valid scenes
+      * If find error, create the Error scenes
+      * Can show the table of Valid scenes (selected by date) or Error scenes
   * Geojson:
     * Upload: Geojson file.
-      * keys: FeatureCollection, name and features
+      * Need keys: FeatureCollection, name and features
       * CRS: WGS 84 (EPSG 4326)
     * Select field: Field for find a feature
-    * Select value: Value of selected field for add in Map
+    * Select value: The value define the feature to add in Map
     * Remove Geojson: Remove the Geojson layer
   * Scenes:
     * Choose the date of the scenes to add them to the Map
