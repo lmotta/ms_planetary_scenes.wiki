@@ -3,7 +3,7 @@
 <!-- Prevfogo logo -->
 [prevfogo_logo]: https://github.com/lmotta/ms_planetary_scenes/blob/main/resources/prev-fogo-logo.png?raw=true
 [![ibama_logo]](http://www.ibama.gov.br) ![prevfogo_logo]
-# Notebook for use images from [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/)  
+# Notebook for use images inside the [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/)  
 JupyterLab "CPU - Python" Enviroment  
 ## Clone this repository: ##  
 * **Menu: File-> Open from URL...**  
