@@ -13,7 +13,22 @@ It will be clone this repository in '~/PlanetaryComputerExamples_prevfogo'
 ## Usage the scenes_process.ipynb notebook: ##  
 * **Open '~/PlanetaryComputerExamples_prevfogo/scenes_process.ipynb'**  
   * It is cool use how application by Voilà  
-![image](https://user-images.githubusercontent.com/193559/218652310-2139583d-ea96-4304-bf7a-85cdc20523ab.png)
+![voila_r](https://user-images.githubusercontent.com/193559/218657793-5e782418-a165-4610-9385-0a7c0c2ec74e.png)
 * **Application**  
 ![app](https://user-images.githubusercontent.com/193559/218654479-62077029-cc1f-47ec-8904-f238572b115b.png)
-
+* **Features**  
+  * Search scenes:
+    * Dates range: Initial and End
+    * Collections: Select collections
+    * Rectangle: Draw a rectangle in map (define the AOI)
+    * **Result**: Creating the set of scenes by date (using for Scenes widget in Map)
+  * Geojson:
+    * Upload: Geojson file.
+      * keys: FeatureCollection, name and features
+      * CRS: WGS 84 (EPSG 4326)
+    * Select field: Field for find a feature
+    * Select value: Value of selected field for add in Map
+    * Remove Geojson: Remove the Geojson layer
+  * Scenes:
+    * Choose the date of the scenes to add them to the Map
+    * Can use the Play for change date automatic
