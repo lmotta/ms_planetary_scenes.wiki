@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/lmotta/ms_planetary_scenes/main/clone_ms_plane
 It will be clone this repository in '~/PlanetaryComputerExamples_prevfogo'  
 ## Usage the scenes_process.ipynb notebook: ##  
 * **Open '~/PlanetaryComputerExamples_prevfogo/scenes_process.ipynb'**  
-  * It is cool use how application by Voilà (need enable Voilà plugin) 
+  * It is cool use how application by Voilà (need enable Voilà plugin)  
 ![voila_r](https://user-images.githubusercontent.com/193559/218657793-5e782418-a165-4610-9385-0a7c0c2ec74e.png)
 * **Application**  
 ![app](https://user-images.githubusercontent.com/193559/218654479-62077029-cc1f-47ec-8904-f238572b115b.png)
